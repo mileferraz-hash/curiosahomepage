@@ -794,6 +794,7 @@ function route(){
     home.hidden=true; const v=$('#v-'+h); v.hidden=false;
     window.scrollTo({top:0,behavior:'instant'});
     observeAll(v); bandsInit();
+        if(window.gtag) gtag('event','ver_servico',{servico:h});
   } else {
     home.hidden=false;
     const target=h && document.getElementById(h);
